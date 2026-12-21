@@ -1660,7 +1660,8 @@ section,
   font-size: 14px;
 }
 
-.contact .php-email-form {
+.contact .php-email-form,
+.crm-form {
   background-color: var(--surface-color);
   box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.1);
   height: 100%;
@@ -1668,14 +1669,18 @@ section,
 }
 
 @media (max-width: 575px) {
-  .contact .php-email-form {
+  .contact .php-email-form,
+  .crm-form {
     padding: 20px;
   }
 }
 
 .contact .php-email-form input[type=text],
+.crm-form input[type=text],
 .contact .php-email-form input[type=email],
-.contact .php-email-form textarea {
+.crm-form input[type=email],
+.contact .php-email-form textarea,
+.crm-form textarea {
   font-size: 14px;
   padding: 10px 15px;
   box-shadow: none;
@@ -1686,18 +1691,25 @@ section,
 }
 
 .contact .php-email-form input[type=text]:focus,
+.crm-form input[type=text]:focus,
 .contact .php-email-form input[type=email]:focus,
-.contact .php-email-form textarea:focus {
+.crm-form input[type=email]:focus,
+.contact .php-email-form textarea:focus,
+.crm-form textarea:focus {
   border-color: var(--accent-color);
 }
 
 .contact .php-email-form input[type=text]::placeholder,
+.crm-form input[type=text]::placeholder,
 .contact .php-email-form input[type=email]::placeholder,
-.contact .php-email-form textarea::placeholder {
+.crm-form input[type=email]::placeholder,
+.contact .php-email-form textarea::placeholder,
+.crm-form textarea::placeholder {
   color: color-mix(in srgb, var(--default-color), transparent 70%);
 }
 
-.contact .php-email-form button[type=submit] {
+.contact .php-email-form button[type=submit],
+.crm-form button[type=submit] {
   color: var(--contrast-color);
   background: var(--accent-color);
   border: 0;
@@ -1706,8 +1718,53 @@ section,
   border-radius: 50px;
 }
 
-.contact .php-email-form button[type=submit]:hover {
+.contact .php-email-form button[type=submit]:hover,
+.crm-form button[type=submit]:hover {
   background: color-mix(in srgb, var(--accent-color), transparent 20%);
+}
+
+.crm-form .sent-message {
+  display: none;
+  color: #ffffff;
+  background: #059652;
+  padding: 15px;
+  margin-bottom: 24px;
+  font-weight: 600;
+}
+
+/* Call for Bids popup */
+.crm-modal .modal-content {
+  background-color: var(--surface-color);
+  border: 0;
+  border-radius: 0;
+}
+
+.crm-modal .modal-header {
+  border: 0;
+  padding: 30px 30px 0 30px;
+}
+
+.crm-modal .modal-title {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.crm-modal .modal-body {
+  padding: 0;
+}
+
+.crm-modal .crm-form {
+  box-shadow: none;
+}
+
+@media (max-width: 575px) {
+  .crm-modal .modal-header {
+    padding: 20px 20px 0 20px;
+  }
+}
+
+.modal-open .scroll-top {
+  visibility: hidden;
 }
 
 /*--------------------------------------------------------------
