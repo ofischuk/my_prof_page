@@ -65,7 +65,7 @@
   <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable modal-lg">
     <div class="modal-content">
       <div class="modal-header">
-        <h2 class="modal-title" id="bidsModalTitle">Call for Bids</h2>
+        <h2 class="modal-title" id="bidsModalTitle">Get The Offer</h2>
         <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
       </div>
       <div class="modal-body"></div>
